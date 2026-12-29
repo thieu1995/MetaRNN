@@ -1,0 +1,168 @@
+{
+  "config": {
+    "seeds": [
+      3,
+      17,
+      41
+    ],
+    "lengths": [
+      128
+    ],
+    "widths": [
+      4
+    ],
+    "epochs": 2,
+    "har_per_class": 16,
+    "tasks": {
+      "har": [
+        "gru/Adam"
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-27.3.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cuda": [],
+    "mps": true,
+    "packages": {
+      "numpy": "2.6.0",
+      "torch": "2.16.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "mealpy": "3.1.0",
+      "permetrics": "2.2.0",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0"
+    }
+  },
+  "device": "cpu",
+  "threads": 1,
+  "archive": "c00b803081a5c797cd5e4b83700a9810b38d53d9d84e01917e090e1fdbc81031",
+  "runs": [
+    {
+      "task": "har",
+      "method": "gru/Adam",
+      "seed": 3,
+      "length": 128,
+      "width": 4,
+      "metric": "accuracy",
+      "value": 0.21875,
+      "train_seconds": 0.5798062089997984,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0005386670000007143,
+      "parameters": 174,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 192,
+      "peak_rss": 513835008,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.8141597509384155,
+          "learning_rate": 0.001,
+          "duration": 0.014491292000457179,
+          "elapsed": 0.5669427499997255
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.8112283945083618,
+          "learning_rate": 0.001,
+          "duration": 0.012569708000228275,
+          "elapsed": 0.5795148750003136
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "har",
+      "method": "gru/Adam",
+      "seed": 17,
+      "length": 128,
+      "width": 4,
+      "metric": "accuracy",
+      "value": 0.15625,
+      "train_seconds": 0.027356458000213024,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0005685830001311842,
+      "parameters": 174,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 192,
+      "peak_rss": 690143232,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.8372217416763306,
+          "learning_rate": 0.001,
+          "duration": 0.01260612500118441,
+          "elapsed": 0.014917290998710087
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.8346033096313477,
+          "learning_rate": 0.001,
+          "duration": 0.012181500000224332,
+          "elapsed": 0.027099957998871105
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "har",
+      "method": "gru/Adam",
+      "seed": 41,
+      "length": 128,
+      "width": 4,
+      "metric": "accuracy",
+      "value": 0.09375,
+      "train_seconds": 0.025987125000028755,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0005415830000856658,
+      "parameters": 174,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 192,
+      "peak_rss": 690192384,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.8302806615829468,
+          "learning_rate": 0.001,
+          "duration": 0.012631792000320274,
+          "elapsed": 0.013588542000434245
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.8276416063308716,
+          "learning_rate": 0.001,
+          "duration": 0.012161374999777763,
+          "elapsed": 0.025751207998837344
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    }
+  ],
+  "summary": {
+    "har/gru/Adam/T128/H4": {
+      "n": 3,
+      "mean": 0.15625,
+      "sd": 0.0625,
+      "median": 0.15625,
+      "iqr": 0.0625,
+      "mean_ci": [
+        0.0009913930156043582,
+        0.31150860698439564
+      ]
+    }
+  }
+}

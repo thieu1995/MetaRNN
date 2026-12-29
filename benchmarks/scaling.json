@@ -1,0 +1,4 @@
+{
+  "seeds":[3,17,41], "lengths":[12,48,96], "widths":[4,16,32], "epochs":2,
+  "tasks":{"regression":["gru/Adam"]}
+}

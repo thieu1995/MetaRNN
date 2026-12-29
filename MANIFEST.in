@@ -1,0 +1,6 @@
+include .readthedocs.yaml AGENTS.md DESIGN.md CHANGELOG.md IMPLEMENTATION_STATUS.md ROADMAP.md CONTRIBUTING.md CITATION.cff RELEASE_READINESS.md mkdocs.yml
+recursive-include docs *.md *.txt
+recursive-include benchmarks *.py *.json *.md
+recursive-include examples *.py
+recursive-include tests *.py
+recursive-include scripts *.py

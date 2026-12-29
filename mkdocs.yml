@@ -1,0 +1,32 @@
+site_name: MetaRNN
+site_url: https://metarnn.readthedocs.io/en/latest/
+edit_uri: edit/main/docs/
+site_description: Recurrent networks with gradient, metaheuristic and hybrid optimization
+repo_url: https://github.com/thieu1995/MetaRNN
+theme: readthedocs
+nav:
+  - Getting started: index.md
+  - Guided examples: tutorials.md
+  - Architectures and equations: architectures.md
+  - Training and evaluation: training.md
+  - Optimization strategies: optimization.md
+  - Forecasting and preprocessing: forecasting.md
+  - Experiments and benchmarks: benchmarks.md
+  - API reference: api.md
+  - FAQ and troubleshooting: troubleshooting.md
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [.]
+          options:
+            show_source: false
+            show_root_heading: true
+            show_signature_annotations: true
+            docstring_style: numpy
+markdown_extensions:
+  - tables
+  - fenced_code
+  - toc:
+      permalink: true

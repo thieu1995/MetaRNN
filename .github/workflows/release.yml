@@ -1,0 +1,66 @@
+name: Release
+on:
+  push:
+    tags:
+      - "v[0-9]+.[0-9]+.[0-9]+"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    if: github.repository == 'thieu1995/MetaRNN' && startsWith(github.ref, 'refs/tags/v')
+    uses: ./.github/workflows/ci.yml
+
+  github:
+    needs: verify
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - name: Check release filenames and publish the tested artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          version="${TAG#v}"
+          wheel="dist/metarnn-$version-py3-none-any.whl"
+          source="dist/metarnn-$version.tar.gz"
+          test -s "$wheel" && test -s "$source"
+          test "$(find dist -type f | wc -l)" -eq 2
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release download "$TAG" --dir previous
+            cmp "$wheel" "previous/$(basename "$wheel")"
+            cmp "$source" "previous/$(basename "$source")"
+          else
+            gh release create "$TAG" "$wheel" "$source" --verify-tag \
+              --title "MetaRNN $version" \
+              --notes "Recurrent regression, classification and forecasting with PyTorch, MEALPY and PerMetrics. See the [changelog](https://github.com/$GH_REPO/blob/$TAG/CHANGELOG.md), [guided examples](https://github.com/$GH_REPO/blob/$TAG/docs/tutorials.md) and [validation report](https://github.com/$GH_REPO/blob/$TAG/RELEASE_READINESS.md)."
+          fi
+
+  pypi:
+    needs: github
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org/project/metarnn/
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: distributions
+          path: dist
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086 # v1.14.3

@@ -1,0 +1,4 @@
+# Static API extraction reads the checkout without installing a tensor backend.
+mkdocs==1.6.1
+mkdocstrings==1.0.8
+mkdocstrings-python==2.0.12
