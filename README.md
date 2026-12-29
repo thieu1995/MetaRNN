@@ -193,7 +193,7 @@ MetaRNN is maintained by [Nguyen Van Thieu](https://github.com/thieu1995) under 
   author  = {Nguyen, Van Thieu},
   title   = {{MetaRNN}: A Unified Python Framework for Gradient-Based and Metaheuristic Optimization of Recurrent Neural Networks},
   year    = {2026},
-  version = {0.1.0},
-  url     = {https://github.com/thieu1995/MetaRNN/releases/tag/v0.1.0}
+  version = {0.1.1},
+  url     = {https://github.com/thieu1995/MetaRNN/releases/tag/v0.1.1}
 }
 ```

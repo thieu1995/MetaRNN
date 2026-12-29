@@ -2,6 +2,36 @@
 
 [GitHub releases](https://github.com/thieu1995/MetaRNN/releases) · [PyPI history](https://pypi.org/project/metarnn/#history) · [Documentation](https://metarnn.readthedocs.io/en/latest/)
 
+## 0.1.1 (2026-12-29)
+
+MetaRNN 0.1.1 adds **24 standalone optimization examples** and a practical guide to choosing a model, solver and evaluation budget. The library now ships 29 offline examples in the source distribution.
+
+### 🧬 11 examples for direct metaheuristic optimization
+
+- [Compare DE, PSO and GWO](https://github.com/thieu1995/MetaRNN/blob/v0.1.1/examples/metaheuristics/compare_optimizers.py) on the same reservoir and validation split. Try optimizer instances, configuration dictionaries and factories.
+- [Fit the readout of every encoder](https://github.com/thieu1995/MetaRNN/blob/v0.1.1/examples/metaheuristics/encoder_readouts.py), select xLSTM gates, train a spatial ConvLSTM head or minimize a custom error quantile with a weight penalty.
+- Inspect how a low-dimensional search reduces the number of coordinates and how vectorized minGRU scoring compares with ordinary synchronous DE.
+
+### 🔀 7 examples for hybrid training
+
+Follow [one script per schedule](https://github.com/thieu1995/MetaRNN/tree/v0.1.1/examples/hybrid) for initialization, hyperparameter search and refitting, refinement, pretrained readouts, alternating stages, block-wise search and local refinement. The examples distinguish gradient updates from fitness calls and validation scores from test results.
+
+### 🔍 6 examples for model selection
+
+[Run a complete search](https://github.com/thieu1995/MetaRNN/tree/v0.1.1/examples/model_selection) with fold-local preprocessing, conditional architectures, grouped sensors, chronological windows, ESN settings or an accuracy–size Pareto front. The Pareto example exports both JSON and an SVG figure.
+
+### 📚 Documentation and packaging
+
+- The README now includes linked project badges, four runnable examples and a guide to the estimator families and optimization strategies.
+- The source archive now includes the catalog and all 29 examples alongside the library and its public documentation. CI executes scripts in nested example directories. Release descriptions come from the matching changelog section.
+- **Compatibility** — Existing 0.1.0 calls continue to work. Model equations, training behavior and dependency requirements are unchanged.
+
+```bash
+python -m pip install --upgrade metarnn==0.1.1
+```
+
+[📦 PyPI](https://pypi.org/project/metarnn/0.1.1/) · [📚 Guided examples](https://metarnn.readthedocs.io/en/latest/tutorials/) · [💻 All 29 scripts](https://github.com/thieu1995/MetaRNN/tree/v0.1.1/examples) · [🔎 Full comparison](https://github.com/thieu1995/MetaRNN/compare/v0.1.0...v0.1.1)
+
 ## 0.1.0 (2026-12-29)
 
 MetaRNN brings gradient training, direct weight search and hybrid optimization to a common scikit-learn interface for recurrent regression, classification and forecasting.

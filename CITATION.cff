@@ -7,9 +7,9 @@ authors:
     given-names: Van Thieu
     website: https://github.com/thieu1995
 repository-code: https://github.com/thieu1995/MetaRNN
-version: 0.1.0
+version: 0.1.1
 date-released: '2026-12-29'
-url: https://github.com/thieu1995/MetaRNN/releases/tag/v0.1.0
+url: https://github.com/thieu1995/MetaRNN/releases/tag/v0.1.1
 abstract: >-
   MetaRNN provides scikit-learn estimators for recurrent regression,
   classification and forecasting with gradient-based, metaheuristic
