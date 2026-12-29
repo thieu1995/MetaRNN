@@ -40,6 +40,13 @@ jobs:
           source="dist/metarnn-$version.tar.gz"
           test -s "$wheel" && test -s "$source"
           test "$(find dist -type f | wc -l)" -eq 2
+          notes="$RUNNER_TEMP/release-notes.md"
+          tar -xOf "$source" "metarnn-$version/CHANGELOG.md" |
+            awk -v v="$version" '
+              /^## / { selected = ($2 == v); next }
+              selected { print }
+            ' > "$notes"
+          grep -q '[^[:space:]]' "$notes"
           if gh release view "$TAG" >/dev/null 2>&1; then
             gh release download "$TAG" --dir previous
             cmp "$wheel" "previous/$(basename "$wheel")"
@@ -47,7 +54,7 @@ jobs:
           else
             gh release create "$TAG" "$wheel" "$source" --verify-tag \
               --title "MetaRNN $version" \
-              --notes "Recurrent regression, classification and forecasting with PyTorch, MEALPY and PerMetrics. See the [changelog](https://github.com/$GH_REPO/blob/$TAG/CHANGELOG.md), [guided examples](https://github.com/$GH_REPO/blob/$TAG/docs/tutorials.md) and [validation report](https://github.com/$GH_REPO/blob/$TAG/RELEASE_READINESS.md)."
+              --notes-file "$notes"
           fi
 
   pypi:

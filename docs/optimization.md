@@ -1,6 +1,6 @@
 # Optimization strategies
 
-See `examples/strategies.py` for runnable searches. All search budgets are small by design. Fit on training data only, optimize validation performance and report an untouched test result.
+Run [all nine strategies](https://github.com/thieu1995/MetaRNN/blob/main/examples/strategies.py) or choose a [guided MEALPY experiment](tutorials.md#6-choose-a-mealpy-experiment). All search budgets are small by design. Fit on training data only, optimize validation performance and report an untouched test result.
 
 ## MEALPY adapter
 

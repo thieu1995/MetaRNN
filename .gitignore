@@ -224,3 +224,6 @@ __marimo__/
 
 .idea/
 benchmark-runs/
+
+# Private workspace files
+/.local/

@@ -30,4 +30,4 @@ Only load artifacts you trust. MetaRNN's joblib persistence is pickle-based. Pre
 
 ### How do I report a problem?
 
-Provide versions, seed, device, estimator parameters, data shapes, the full traceback and a small synthetic reproducer. The release report lists tested environments and open verification gaps.
+Provide versions, seed, device, estimator parameters, data shapes, the full traceback and a small synthetic reproducer. See [device support](index.md#devices) for tested configurations and hardware limitations.

@@ -27,6 +27,8 @@ dependencies = [
 Repository = "https://github.com/thieu1995/MetaRNN"
 Author = "https://github.com/thieu1995"
 Documentation = "https://metarnn.readthedocs.io/en/latest/"
+Examples = "https://github.com/thieu1995/MetaRNN/tree/main/examples"
+Releases = "https://github.com/thieu1995/MetaRNN/releases"
 Issues = "https://github.com/thieu1995/MetaRNN/issues"
 Changelog = "https://github.com/thieu1995/MetaRNN/blob/main/CHANGELOG.md"
 

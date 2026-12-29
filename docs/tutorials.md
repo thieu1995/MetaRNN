@@ -122,3 +122,29 @@ Load only trusted artifacts. Joblib can execute code during deserialization. Rec
 * For a future value, choose a prediction origin and build windows using positive lags. Never include a target timestamp in its input window.
 * For images, maintain the axes (samples, time, channels, height, width). Use the spatial example to check the order of leads and output channels.
 * To report a research comparison, start with the [benchmark protocol](benchmarks.md). Record seeds, elapsed time, objective calls, updates and processed samples for every method.
+
+## 6. Choose a MEALPY experiment
+
+The [complete example catalog](https://github.com/thieu1995/MetaRNN/tree/main/examples) links 29 independent programs. Each uses local synthetic data, fixed seeds and a small CPU budget. Start with the decision you want the optimizer to make.
+
+| Question | Run from the repository root | What to compare |
+|---|---|---|
+| Which optimizer should fit my readout? | [`python examples/metaheuristics/compare_optimizers.py`](https://github.com/thieu1995/MetaRNN/blob/main/examples/metaheuristics/compare_optimizers.py) | Validation log loss for DE, PSO and GWO on a common ESN reservoir |
+| Can I restrict search to particular gates? | [`python examples/metaheuristics/xlstm_gate_search.py`](https://github.com/thieu1995/MetaRNN/blob/main/examples/metaheuristics/xlstm_gate_search.py) | Names and sizes of the selected parameters |
+| How does refinement change training error? | [`python examples/hybrid/refine_gru.py`](https://github.com/thieu1995/MetaRNN/blob/main/examples/hybrid/refine_gru.py) | Fitness of the initial network and the best solution after refinement |
+| Can I afford to train every proposal? | [`python examples/hybrid/local_refinement.py`](https://github.com/thieu1995/MetaRNN/blob/main/examples/hybrid/local_refinement.py) | Total gradient updates, validation MAE and held-out MAE |
+| Which sensors should I keep? | [`python examples/model_selection/grouped_features.py`](https://github.com/thieu1995/MetaRNN/blob/main/examples/model_selection/grouped_features.py) | Selected channels, hidden width and test balanced accuracy |
+| How much history is useful? | [`python examples/model_selection/temporal_search.py`](https://github.com/thieu1995/MetaRNN/blob/main/examples/model_selection/temporal_search.py) | Selected lookback, channels and error over the two forecast leads |
+| Is a larger classifier worthwhile? | [`python examples/model_selection/pareto_classifier.py`](https://github.com/thieu1995/MetaRNN/blob/main/examples/model_selection/pareto_classifier.py) | Validation accuracy against parameter count for every retained solution |
+
+### Read a solver comparison
+
+The optimizer comparison splits 80 sequences into 48 for fitting, 16 for choosing the solver and 16 for the final test. It clones the same estimator for each run and caps each search at 32 objective calls. The lowest validation log loss selects the solver. A fresh estimator then fits all 64 development samples. The last line reports performance on the 16 untouched samples. To add a solver, extend the `solvers` dictionary and check its minimum population size and parameter requirements.
+
+### Interpret the cost of a hybrid schedule
+
+In local refinement, each evaluation trains a copy on 48 examples with a batch size of 16 for two epochs. That costs six gradient updates per evaluated proposal. A limit of 12 calls therefore allows up to 72 updates. The selected `best_solution_` contains the starting coordinates. The fitted `model_` contains the trained weights. The example checks that evaluating this fitted model reproduces the validation fitness.
+
+### Move to your own time series
+
+In the temporal search example, replace the generated series with rows sorted from oldest to newest. Keep the final two observations aside before fitting. The search receives raw rows so it can vary the lookback and stride without changing the evaluation dates. For repeated forecast origins, follow the [walk-forward protocol](forecasting.md). For accuracy and size objectives, the Pareto example writes an SVG and JSON in a temporary directory. Choose a persistent output folder to retain those files.

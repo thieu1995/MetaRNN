@@ -22,7 +22,7 @@ python -m pip install --upgrade pip
 python -m pip install .
 ```
 
-Use `.venv\Scripts\activate` on Windows. For a development checkout install `python -m pip install -e ".[dev,benchmark]"`. The wheel includes the Python library. The source archive adds tutorials, benchmarks and tests. The metadata permits minor and patch upgrades within the dependency families. The compatibility report identifies the specific environments exercised. Pandas also enters through MEALPY.
+Use `.venv\Scripts\activate` on Windows. For a development checkout install `python -m pip install -e ".[dev,benchmark]"`. The wheel includes the Python library. The source archive adds tutorials, benchmarks and tests. The metadata permits minor and patch upgrades within the dependency families. Linux CI tests Python 3.10 through 3.14 on CPU. MEALPY also depends on pandas.
 
 ## First fit
 
@@ -52,7 +52,7 @@ The output columns follow `classes_`. A binary decision score is the log odds of
 | Optimize temporal lags on raw series | `TemporalSearch` |
 | Study trade-offs | `MultiObjectiveSearch` |
 
-Use [architecture options](architectures.md) for recurrence details and [the search guide](optimization.md) for computational limits. `examples/quickstart.py`, `examples/architectures.py`, `examples/forecasting.py`, `examples/spatial.py` and `examples/strategies.py` run offline from the repository. Their tiny training budgets keep the integration tests fast.
+Use [architecture options](architectures.md) for recurrence details and [the search guide](optimization.md) for computational limits. The [example catalog](https://github.com/thieu1995/MetaRNN/tree/main/examples) includes 29 offline programs. Follow the [guided experiments](tutorials.md#6-choose-a-mealpy-experiment) to compare MEALPY solvers, hybrid training costs and model selection decisions.
 
 ## Devices
 
