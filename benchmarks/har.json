@@ -1,0 +1,4 @@
+{
+  "seeds":[3,17,41],"lengths":[128],"widths":[4],"epochs":2,"har_per_class":16,
+  "tasks":{"har":["gru/Adam"]}
+}

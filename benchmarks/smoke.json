@@ -1,0 +1,10 @@
+{
+  "seeds":[3,17,41], "lengths":[12], "widths":[4], "epochs":2,
+  "tasks":{
+    "regression":["rnn/SGD","lstm/Adam","gru/AdamW","PSO","DE","Hybrid","grid","random","tune"],
+    "classification":["gru/Adam"],
+    "univariate":["gru/Adam","naive","seasonal"],
+    "multivariate":["gru/Adam","naive","seasonal"],
+    "spatial":["convlstm/Adam"]
+  }
+}

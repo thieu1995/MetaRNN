@@ -1,0 +1,3610 @@
+{
+  "config": {
+    "seeds": [
+      3,
+      17,
+      41
+    ],
+    "lengths": [
+      12
+    ],
+    "widths": [
+      4
+    ],
+    "epochs": 2,
+    "tasks": {
+      "regression": [
+        "rnn/SGD",
+        "lstm/Adam",
+        "gru/AdamW",
+        "PSO",
+        "DE",
+        "Hybrid",
+        "grid",
+        "random",
+        "tune"
+      ],
+      "classification": [
+        "gru/Adam"
+      ],
+      "univariate": [
+        "gru/Adam",
+        "naive",
+        "seasonal"
+      ],
+      "multivariate": [
+        "gru/Adam",
+        "naive",
+        "seasonal"
+      ],
+      "spatial": [
+        "convlstm/Adam"
+      ]
+    }
+  },
+  "environment": {
+    "python": "3.12.13",
+    "platform": "macOS-27.3.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "cuda": [],
+    "mps": true,
+    "packages": {
+      "numpy": "2.6.0",
+      "torch": "2.16.0",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.10.0",
+      "mealpy": "3.1.0",
+      "permetrics": "2.2.0",
+      "matplotlib": "3.11.2",
+      "joblib": "1.6.0"
+    }
+  },
+  "device": "cpu",
+  "threads": 1,
+  "archive": null,
+  "runs": [
+    {
+      "task": "regression",
+      "method": "rnn/SGD",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.4692073600868174,
+      "train_seconds": 0.5410113329999149,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 8.158300079230685e-05,
+      "parameters": 41,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 468598784,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.5154653787612915,
+          "learning_rate": 0.001,
+          "duration": 0.001922125000419328,
+          "elapsed": 0.5399550000001909
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.498613953590393,
+          "learning_rate": 0.001,
+          "duration": 0.0008877090003807098,
+          "elapsed": 0.5408449590013333
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "lstm/Adam",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.3832129931345774,
+      "train_seconds": 0.004588667001371505,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00013491699974110816,
+      "parameters": 149,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 472662016,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.3152941465377808,
+          "learning_rate": 0.001,
+          "duration": 0.002417333000266808,
+          "elapsed": 0.0035492909992171917
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.3104486465454102,
+          "learning_rate": 0.001,
+          "duration": 0.0009079169994947733,
+          "elapsed": 0.00445820800086949
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "gru/AdamW",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.6820698660342912,
+      "train_seconds": 0.00482387499869219,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00011500000073283445,
+      "parameters": 113,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 473497600,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.8502053022384644,
+          "learning_rate": 0.001,
+          "duration": 0.002282333000039216,
+          "elapsed": 0.002788874999168911
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.8336164951324463,
+          "learning_rate": 0.001,
+          "duration": 0.0018639169993548421,
+          "elapsed": 0.004654459000448696
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "PSO",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.5118984564981104,
+      "train_seconds": 0.012468250000893022,
+      "optimization_seconds": 0.00884099999893806,
+      "latency_seconds": 0.00010791699969558977,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 0,
+      "samples": 1296,
+      "peak_rss": 474136576,
+      "history": [
+        {
+          "stage": "full_weights",
+          "best_fitness": 1.430343508720398,
+          "evaluations": 18,
+          "duration": 0.00884099999893806,
+          "stopped": null
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 1.7358720302581787,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0009274579988414189,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 2.552609443664551,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0013859169994248077,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 2.7627782821655273,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0018717499988269992,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 1.9900864362716675,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0023245419997692807,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 1.5827019214630127,
+          "best": 1.5827019214630127,
+          "elapsed": 0.002750166999248904,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 2.09445858001709,
+          "best": 1.5827019214630127,
+          "elapsed": 0.0032053750001068693,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 1.9895915985107422,
+          "best": 1.5827019214630127,
+          "elapsed": 0.003722166999068577,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 1.8392329216003418,
+          "best": 1.5827019214630127,
+          "elapsed": 0.00417583299895341,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 1.728880524635315,
+          "best": 1.5827019214630127,
+          "elapsed": 0.004617874999894411,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 2.5229296684265137,
+          "best": 1.5827019214630127,
+          "elapsed": 0.00512591699953191,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 1.7918546199798584,
+          "best": 1.5827019214630127,
+          "elapsed": 0.00555795800028136,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 1.9872796535491943,
+          "best": 1.5827019214630127,
+          "elapsed": 0.006000332999974489,
+          "generation": 1,
+          "population_mean": 1.810675581296285,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 1.6173747777938843,
+          "best": 1.5827019214630127,
+          "elapsed": 0.006535124999572872,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 1.4887257814407349,
+          "best": 1.4887257814407349,
+          "elapsed": 0.006984957999520702,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 1.8705705404281616,
+          "best": 1.4887257814407349,
+          "elapsed": 0.0074354169992147945,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 1.430343508720398,
+          "best": 1.430343508720398,
+          "elapsed": 0.007874499999161344,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.6441471576690674,
+          "best": 1.430343508720398,
+          "elapsed": 0.008320124999954714,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.434314489364624,
+          "best": 1.430343508720398,
+          "elapsed": 0.008767374998569721,
+          "generation": 2,
+          "population_mean": 1.5470568339029949,
+          "stage": "full_weights"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "DE",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.4493217591259762,
+      "train_seconds": 0.010019040999395656,
+      "optimization_seconds": 0.00868804200035811,
+      "latency_seconds": 0.00010720899990701582,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 0,
+      "samples": 1296,
+      "peak_rss": 474300416,
+      "history": [
+        {
+          "stage": "full_weights",
+          "best_fitness": 1.4492356777191162,
+          "evaluations": 18,
+          "duration": 0.00868804200035811,
+          "stopped": null
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 1.7358720302581787,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0006787920010538073,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 2.552609443664551,
+          "best": 1.7358720302581787,
+          "elapsed": 0.001119167000069865,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 2.7627782821655273,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0015965420006978093,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 1.9900864362716675,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0020145000016782433,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 1.5827019214630127,
+          "best": 1.5827019214630127,
+          "elapsed": 0.0024257920013042167,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 2.09445858001709,
+          "best": 1.5827019214630127,
+          "elapsed": 0.0028402920015651034,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 2.6331429481506348,
+          "best": 1.5827019214630127,
+          "elapsed": 0.003360125001563574,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 2.9154765605926514,
+          "best": 1.5827019214630127,
+          "elapsed": 0.0038494170003104955,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 2.395524740219116,
+          "best": 1.5827019214630127,
+          "elapsed": 0.004438709000169183,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 2.4417755603790283,
+          "best": 1.5827019214630127,
+          "elapsed": 0.0049218750009458745,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 1.7806252241134644,
+          "best": 1.5827019214630127,
+          "elapsed": 0.005417959000624251,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 2.5666263103485107,
+          "best": 1.5827019214630127,
+          "elapsed": 0.00585625000167056,
+          "generation": 1,
+          "population_mean": 2.0585421919822693,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 2.154481887817383,
+          "best": 1.5827019214630127,
+          "elapsed": 0.006391375000021071,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 2.593904495239258,
+          "best": 1.5827019214630127,
+          "elapsed": 0.006871958999909111,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 1.4798016548156738,
+          "best": 1.4798016548156738,
+          "elapsed": 0.00731308400099806,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 1.4492356777191162,
+          "best": 1.4492356777191162,
+          "elapsed": 0.0077387920009641675,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.765411376953125,
+          "best": 1.4492356777191162,
+          "elapsed": 0.008173584001269774,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 2.403749704360962,
+          "best": 1.4492356777191162,
+          "elapsed": 0.008619625001301756,
+          "generation": 2,
+          "population_mean": 1.8157798846562703,
+          "stage": "full_weights"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "Hybrid",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.5022205920629559,
+      "train_seconds": 0.013423832999251317,
+      "optimization_seconds": 0.008527333000529325,
+      "latency_seconds": 0.00010866700176848099,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 6,
+      "samples": 1440,
+      "peak_rss": 474464256,
+      "history": [
+        {
+          "stage": "initialization",
+          "best_fitness": 1.430343508720398,
+          "evaluations": 18,
+          "duration": 0.008527333000529325,
+          "stopped": null
+        },
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.4289228916168213,
+          "learning_rate": 0.001,
+          "duration": 0.0019396250008867355,
+          "elapsed": 0.01160070799960522
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.4208400249481201,
+          "learning_rate": 0.001,
+          "duration": 0.0016936669999267906,
+          "elapsed": 0.013295582999489852
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 1.7358720302581787,
+          "best": 1.7358720302581787,
+          "elapsed": 0.000591792000705027,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 2.552609443664551,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0011451250011305092,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 2.7627782821655273,
+          "best": 1.7358720302581787,
+          "elapsed": 0.001670750001721899,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 1.9900864362716675,
+          "best": 1.7358720302581787,
+          "elapsed": 0.0021343330008676276,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 1.5827019214630127,
+          "best": 1.5827019214630127,
+          "elapsed": 0.0025923750017682323,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 2.09445858001709,
+          "best": 1.5827019214630127,
+          "elapsed": 0.003026958000191371,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 1.9895915985107422,
+          "best": 1.5827019214630127,
+          "elapsed": 0.003522167000483023,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 1.8392329216003418,
+          "best": 1.5827019214630127,
+          "elapsed": 0.003993917000116198,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 1.728880524635315,
+          "best": 1.5827019214630127,
+          "elapsed": 0.004447542001798865,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 2.5229296684265137,
+          "best": 1.5827019214630127,
+          "elapsed": 0.004879583000729326,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 1.7918546199798584,
+          "best": 1.5827019214630127,
+          "elapsed": 0.005300583001371706,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 1.9872796535491943,
+          "best": 1.5827019214630127,
+          "elapsed": 0.00572058300167555,
+          "generation": 1,
+          "population_mean": 1.810675581296285,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 1.6173747777938843,
+          "best": 1.5827019214630127,
+          "elapsed": 0.006240167000214569,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 1.4887257814407349,
+          "best": 1.4887257814407349,
+          "elapsed": 0.006686625001748325,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 1.8705705404281616,
+          "best": 1.4887257814407349,
+          "elapsed": 0.00713516700125183,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 1.430343508720398,
+          "best": 1.430343508720398,
+          "elapsed": 0.007586167001136346,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.6441471576690674,
+          "best": 1.430343508720398,
+          "elapsed": 0.008022750000236556,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.434314489364624,
+          "best": 1.430343508720398,
+          "elapsed": 0.008464500000627595,
+          "generation": 2,
+          "population_mean": 1.5470568339029949,
+          "stage": "initialization"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "grid",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.2761108866937507,
+      "train_seconds": 0.0861981250000099,
+      "optimization_seconds": 0.08186105262757337,
+      "latency_seconds": 0.00012308299847063608,
+      "parameters": 260,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 475955200,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.0663937330245972,
+          "learning_rate": 0.001,
+          "duration": 0.0019726669997908175,
+          "elapsed": 0.0023490829989896156
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.0558936595916748,
+          "learning_rate": 0.001,
+          "duration": 0.0018832080004358431,
+          "elapsed": 0.0042330420001235325
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": -0.11927783489227295,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 2,
+          "fitness": -0.16331452131271362,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 3,
+          "fitness": -0.49363356828689575,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.3840677738189697,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 5,
+          "fitness": -0.29935359954833984,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 6,
+          "fitness": 0.14229118824005127,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 7,
+          "fitness": -0.160830557346344,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 8,
+          "fitness": -0.0036129355430603027,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 9,
+          "fitness": -0.09269446134567261,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 10,
+          "fitness": -0.1938583254814148,
+          "best": 0.14229118824005127
+        }
+      ],
+      "fit_width": 7
+    },
+    {
+      "task": "regression",
+      "method": "random",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.2761108866937507,
+      "train_seconds": 0.07533895800042956,
+      "optimization_seconds": 0.07066786119867174,
+      "latency_seconds": 0.00012849999984609894,
+      "parameters": 260,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 476020736,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.0663937330245972,
+          "learning_rate": 0.001,
+          "duration": 0.0021042080006736796,
+          "elapsed": 0.002465708999807248
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.0558936595916748,
+          "learning_rate": 0.001,
+          "duration": 0.0020708339998236625,
+          "elapsed": 0.004537625000011758
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": -0.11927783489227295,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 2,
+          "fitness": -0.16331452131271362,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 3,
+          "fitness": -0.49363356828689575,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.3840677738189697,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 5,
+          "fitness": -0.29935359954833984,
+          "best": -0.11927783489227295
+        },
+        {
+          "evaluation": 6,
+          "fitness": 0.14229118824005127,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 7,
+          "fitness": -0.160830557346344,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 8,
+          "fitness": -0.0036129355430603027,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 9,
+          "fitness": -0.09269446134567261,
+          "best": 0.14229118824005127
+        },
+        {
+          "evaluation": 10,
+          "fitness": -0.1938583254814148,
+          "best": 0.14229118824005127
+        }
+      ],
+      "fit_width": 7
+    },
+    {
+      "task": "regression",
+      "method": "tune",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.2761108866937507,
+      "train_seconds": 0.09533445899978688,
+      "optimization_seconds": 0.09043929099971137,
+      "latency_seconds": 0.00011354100024618674,
+      "parameters": 260,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 476676096,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.0663937330245972,
+          "learning_rate": 0.001,
+          "duration": 0.0018862080014514504,
+          "elapsed": 0.0022572910002054414
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.0558936595916748,
+          "learning_rate": 0.001,
+          "duration": 0.0019518339995556744,
+          "elapsed": 0.004209791000903351
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 0.11927783489227295,
+          "best": 0.11927783489227295,
+          "elapsed": 0.012265457999092177,
+          "run": 0
+        },
+        {
+          "evaluation": 2,
+          "fitness": 0.49363356828689575,
+          "best": 0.11927783489227295,
+          "elapsed": 0.02092724999965867,
+          "run": 0
+        },
+        {
+          "evaluation": 3,
+          "fitness": 0.09269446134567261,
+          "best": 0.09269446134567261,
+          "elapsed": 0.029514915999243385,
+          "run": 0
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.14229118824005127,
+          "best": -0.14229118824005127,
+          "elapsed": 0.03820237500076473,
+          "run": 0
+        },
+        {
+          "evaluation": 5,
+          "fitness": 0.11927783489227295,
+          "best": -0.14229118824005127,
+          "elapsed": 0.047896041000058176,
+          "run": 0
+        },
+        {
+          "evaluation": 6,
+          "fitness": 0.29935359954833984,
+          "best": -0.14229118824005127,
+          "elapsed": 0.056432249999488704,
+          "run": 0
+        },
+        {
+          "evaluation": 7,
+          "fitness": 0.0036129355430603027,
+          "best": -0.14229118824005127,
+          "elapsed": 0.06495329099925584,
+          "run": 0
+        },
+        {
+          "evaluation": 8,
+          "fitness": 0.160830557346344,
+          "best": -0.14229118824005127,
+          "elapsed": 0.072664999999688,
+          "run": 0
+        },
+        {
+          "evaluation": 9,
+          "fitness": 0.160830557346344,
+          "best": -0.14229118824005127,
+          "elapsed": 0.0805052079995221,
+          "run": 0
+        },
+        {
+          "evaluation": 10,
+          "fitness": 0.29935359954833984,
+          "best": -0.14229118824005127,
+          "elapsed": 0.08813866600030451,
+          "generation": 1,
+          "population_mean": 0.03851437568664551,
+          "run": 0
+        }
+      ],
+      "fit_width": 7
+    },
+    {
+      "task": "classification",
+      "method": "gru/Adam",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "accuracy",
+      "value": 0.5,
+      "train_seconds": 0.004245000000082655,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0001508330005890457,
+      "parameters": 113,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 477036544,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.7649234533309937,
+          "learning_rate": 0.001,
+          "duration": 0.0018173749995185062,
+          "elapsed": 0.0025452500012761448
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.7632297873497009,
+          "learning_rate": 0.001,
+          "duration": 0.0015790830002515577,
+          "elapsed": 0.004125541001485544
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "univariate",
+      "method": "gru/Adam",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9015991920324189,
+      "train_seconds": 0.0036891669988108333,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 9.862499973678496e-05,
+      "parameters": 89,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 477085696,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.8276586532592773,
+          "learning_rate": 0.001,
+          "duration": 0.001582250000865315,
+          "elapsed": 0.0019516669999575242
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.8110982179641724,
+          "learning_rate": 0.001,
+          "duration": 0.0016176670014829142,
+          "elapsed": 0.003570207998564001
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "univariate",
+      "method": "naive",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.3705756740037477,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 4.166668077232316e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "univariate",
+      "method": "seasonal",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.06751464093817942,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 3.2958344794072523e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "multivariate",
+      "method": "gru/Adam",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.695726379282616,
+      "train_seconds": 0.003616875001171138,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 9.662499905971345e-05,
+      "parameters": 106,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 477085696,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.4974655508995056,
+          "learning_rate": 0.001,
+          "duration": 0.0015272499986167531,
+          "elapsed": 0.0018924159994639922
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.4900743067264557,
+          "learning_rate": 0.001,
+          "duration": 0.0016169580012501683,
+          "elapsed": 0.0035100830009469064
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "multivariate",
+      "method": "naive",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.37243874289848095,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 3.9916661383661754e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "multivariate",
+      "method": "seasonal",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.06356809495963466,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 2.429169398965314e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "spatial",
+      "method": "convlstm/Adam",
+      "seed": 3,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.22037529619654245,
+      "train_seconds": 0.02594416700048896,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0002866670001822058,
+      "parameters": 753,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 480575488,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.05276922881603241,
+          "learning_rate": 0.001,
+          "duration": 0.012586333001308958,
+          "elapsed": 0.01312737499938521
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.05037246644496918,
+          "learning_rate": 0.001,
+          "duration": 0.012645917000554618,
+          "elapsed": 0.025774416000786005
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "rnn/SGD",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.1510322454941122,
+      "train_seconds": 0.0025439999990339857,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 8.004200026334729e-05,
+      "parameters": 41,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 480903168,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.8885587453842163,
+          "learning_rate": 0.001,
+          "duration": 0.0009872919999907026,
+          "elapsed": 0.0016002079992176732
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.8758591413497925,
+          "learning_rate": 0.001,
+          "duration": 0.0007955839992064284,
+          "elapsed": 0.002397165999354911
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "lstm/Adam",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.0916444432038666,
+      "train_seconds": 0.002803290999509045,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00012516700007836334,
+      "parameters": 149,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 480903168,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.613065242767334,
+          "learning_rate": 0.001,
+          "duration": 0.001151582999227685,
+          "elapsed": 0.001628334000997711
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.606536626815796,
+          "learning_rate": 0.001,
+          "duration": 0.0010412089995952556,
+          "elapsed": 0.0026705000000220025
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "gru/AdamW",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9709756339872747,
+      "train_seconds": 0.004305874999772641,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00011549999908311293,
+      "parameters": 113,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 480903168,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.2882816791534424,
+          "learning_rate": 0.001,
+          "duration": 0.00176941600147984,
+          "elapsed": 0.0023007500003586756
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.2748985290527344,
+          "learning_rate": 0.001,
+          "duration": 0.0018360419999225996,
+          "elapsed": 0.004137875001106295
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "PSO",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9605999968167515,
+      "train_seconds": 0.01021158399998967,
+      "optimization_seconds": 0.008536875000572763,
+      "latency_seconds": 9.962500007532071e-05,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 0,
+      "samples": 1296,
+      "peak_rss": 480903168,
+      "history": [
+        {
+          "stage": "full_weights",
+          "best_fitness": 1.0886491537094116,
+          "evaluations": 18,
+          "duration": 0.008536875000572763,
+          "stopped": null
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 2.942593574523926,
+          "best": 2.942593574523926,
+          "elapsed": 0.0007356250007433118,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 5.960798263549805,
+          "best": 2.942593574523926,
+          "elapsed": 0.0012255830006324686,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 2.6377856731414795,
+          "best": 2.6377856731414795,
+          "elapsed": 0.0016846660000737756,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 1.2375216484069824,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0021143750000192085,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 2.1481971740722656,
+          "best": 1.2375216484069824,
+          "elapsed": 0.002536333000534796,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 2.648165702819824,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0029697080008190824,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 2.2264139652252197,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0034929160010506166,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 1.3450626134872437,
+          "best": 1.2375216484069824,
+          "elapsed": 0.003946374999941327,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 1.9273940324783325,
+          "best": 1.2375216484069824,
+          "elapsed": 0.004381415999887395,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 1.1938261985778809,
+          "best": 1.1938261985778809,
+          "elapsed": 0.004824000001462991,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 2.552166223526001,
+          "best": 1.1938261985778809,
+          "elapsed": 0.005271791000268422,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 2.4701907634735107,
+          "best": 1.1938261985778809,
+          "elapsed": 0.00571108300027845,
+          "generation": 1,
+          "population_mean": 1.8851807912190754,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 1.8610025644302368,
+          "best": 1.1938261985778809,
+          "elapsed": 0.006239000000277883,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 1.7899093627929688,
+          "best": 1.1938261985778809,
+          "elapsed": 0.006693332999930135,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 1.6183357238769531,
+          "best": 1.1938261985778809,
+          "elapsed": 0.00713499999983469,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 1.0886491537094116,
+          "best": 1.0886491537094116,
+          "elapsed": 0.007577207999929669,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.3450449705123901,
+          "best": 1.0886491537094116,
+          "elapsed": 0.00801908300127252,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.272404670715332,
+          "best": 1.0886491537094116,
+          "elapsed": 0.008455082999716979,
+          "generation": 2,
+          "population_mean": 1.4217499494552612,
+          "stage": "full_weights"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "DE",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.0347490937927168,
+      "train_seconds": 0.009753374999490916,
+      "optimization_seconds": 0.008428208999248454,
+      "latency_seconds": 9.804199908103328e-05,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 0,
+      "samples": 1296,
+      "peak_rss": 480903168,
+      "history": [
+        {
+          "stage": "full_weights",
+          "best_fitness": 1.2375216484069824,
+          "evaluations": 18,
+          "duration": 0.008428208999248454,
+          "stopped": null
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 2.942593574523926,
+          "best": 2.942593574523926,
+          "elapsed": 0.0006220840004971251,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 5.960798263549805,
+          "best": 2.942593574523926,
+          "elapsed": 0.0011264999993727542,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 2.6377856731414795,
+          "best": 2.6377856731414795,
+          "elapsed": 0.0015948340005706996,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 1.2375216484069824,
+          "best": 1.2375216484069824,
+          "elapsed": 0.002019584000663599,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 2.1481971740722656,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0024375840002903715,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 2.648165702819824,
+          "best": 1.2375216484069824,
+          "elapsed": 0.002861917000700487,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 1.6886858940124512,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0033803749993239762,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 2.2363688945770264,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0038362089999282034,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 2.7859668731689453,
+          "best": 1.2375216484069824,
+          "elapsed": 0.004291375000320841,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 1.3830037117004395,
+          "best": 1.2375216484069824,
+          "elapsed": 0.00473141700058477,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 2.214310884475708,
+          "best": 1.2375216484069824,
+          "elapsed": 0.00519608400099969,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 6.49823522567749,
+          "best": 1.2375216484069824,
+          "elapsed": 0.005654209000567789,
+          "generation": 1,
+          "population_mean": 2.099454164505005,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 1.34580659866333,
+          "best": 1.2375216484069824,
+          "elapsed": 0.006224041999303154,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 1.6400506496429443,
+          "best": 1.2375216484069824,
+          "elapsed": 0.006684292000500136,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 3.497694253921509,
+          "best": 1.2375216484069824,
+          "elapsed": 0.007106999999450636,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 1.7971420288085938,
+          "best": 1.2375216484069824,
+          "elapsed": 0.00752920900049503,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 2.138139486312866,
+          "best": 1.2375216484069824,
+          "elapsed": 0.007944834000227274,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.6388899087905884,
+          "best": 1.2375216484069824,
+          "elapsed": 0.00836275000074238,
+          "generation": 2,
+          "population_mean": 1.7730323274930317,
+          "stage": "full_weights"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "Hybrid",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9485815415665512,
+      "train_seconds": 0.01285220899990236,
+      "optimization_seconds": 0.008166707999407663,
+      "latency_seconds": 0.00010174999988521449,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 6,
+      "samples": 1440,
+      "peak_rss": 480903168,
+      "history": [
+        {
+          "stage": "initialization",
+          "best_fitness": 1.0886491537094116,
+          "evaluations": 18,
+          "duration": 0.008166707999407663,
+          "stopped": null
+        },
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.086826205253601,
+          "learning_rate": 0.001,
+          "duration": 0.0018105839990312234,
+          "elapsed": 0.01112437499978114
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.077567458152771,
+          "learning_rate": 0.001,
+          "duration": 0.0015901669994491385,
+          "elapsed": 0.01271558299958997
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 2.942593574523926,
+          "best": 2.942593574523926,
+          "elapsed": 0.0006080829989514314,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 5.960798263549805,
+          "best": 2.942593574523926,
+          "elapsed": 0.001062665998688317,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 2.6377856731414795,
+          "best": 2.6377856731414795,
+          "elapsed": 0.001549290998809738,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 1.2375216484069824,
+          "best": 1.2375216484069824,
+          "elapsed": 0.002013040999372606,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 2.1481971740722656,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0024378329999308335,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 2.648165702819824,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0028604159997485112,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 2.2264139652252197,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0033370000001013977,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 1.3450626134872437,
+          "best": 1.2375216484069824,
+          "elapsed": 0.0037685409988625906,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 1.9273940324783325,
+          "best": 1.2375216484069824,
+          "elapsed": 0.004214540998873417,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 1.1938261985778809,
+          "best": 1.1938261985778809,
+          "elapsed": 0.0046411659986915765,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 2.552166223526001,
+          "best": 1.1938261985778809,
+          "elapsed": 0.005064707998826634,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 2.4701907634735107,
+          "best": 1.1938261985778809,
+          "elapsed": 0.005480457999510691,
+          "generation": 1,
+          "population_mean": 1.8851807912190754,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 1.8610025644302368,
+          "best": 1.1938261985778809,
+          "elapsed": 0.005972416000076919,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 1.7899093627929688,
+          "best": 1.1938261985778809,
+          "elapsed": 0.006456749999415479,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 1.6183357238769531,
+          "best": 1.1938261985778809,
+          "elapsed": 0.00686320800014073,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 1.0886491537094116,
+          "best": 1.0886491537094116,
+          "elapsed": 0.007274207999216742,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.3450449705123901,
+          "best": 1.0886491537094116,
+          "elapsed": 0.007686332999583101,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.272404670715332,
+          "best": 1.0886491537094116,
+          "elapsed": 0.00810033299967472,
+          "generation": 2,
+          "population_mean": 1.4217499494552612,
+          "stage": "initialization"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "grid",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.0666802083838898,
+      "train_seconds": 0.07664624999961234,
+      "optimization_seconds": 0.07131234954795218,
+      "latency_seconds": 0.00013358400065044407,
+      "parameters": 205,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 480935936,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.2546629905700684,
+          "learning_rate": 0.001,
+          "duration": 0.002540166999096982,
+          "elapsed": 0.0029048750002402812
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.2451999187469482,
+          "learning_rate": 0.001,
+          "duration": 0.0022736249993613455,
+          "elapsed": 0.005179834000955452
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": -0.1340886354446411,
+          "best": -0.1340886354446411
+        },
+        {
+          "evaluation": 2,
+          "fitness": -0.308988094329834,
+          "best": -0.1340886354446411
+        },
+        {
+          "evaluation": 3,
+          "fitness": -0.019418418407440186,
+          "best": -0.019418418407440186
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.31459397077560425,
+          "best": -0.019418418407440186
+        },
+        {
+          "evaluation": 5,
+          "fitness": 0.01579335331916809,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 6,
+          "fitness": -0.1488664150238037,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 7,
+          "fitness": -0.2920519709587097,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 8,
+          "fitness": -0.08082997798919678,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 9,
+          "fitness": -0.1873418688774109,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 10,
+          "fitness": -0.21386146545410156,
+          "best": 0.01579335331916809
+        }
+      ],
+      "fit_width": 6
+    },
+    {
+      "task": "regression",
+      "method": "random",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.0666802083838898,
+      "train_seconds": 0.07860174999950686,
+      "optimization_seconds": 0.07441678868053714,
+      "latency_seconds": 0.00011179200009792112,
+      "parameters": 205,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 480935936,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.2546629905700684,
+          "learning_rate": 0.001,
+          "duration": 0.0018589999999676365,
+          "elapsed": 0.0022310420008579968
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.2451999187469482,
+          "learning_rate": 0.001,
+          "duration": 0.0018557919993327232,
+          "elapsed": 0.004087584000444622
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": -0.1340886354446411,
+          "best": -0.1340886354446411
+        },
+        {
+          "evaluation": 2,
+          "fitness": -0.308988094329834,
+          "best": -0.1340886354446411
+        },
+        {
+          "evaluation": 3,
+          "fitness": -0.019418418407440186,
+          "best": -0.019418418407440186
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.31459397077560425,
+          "best": -0.019418418407440186
+        },
+        {
+          "evaluation": 5,
+          "fitness": 0.01579335331916809,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 6,
+          "fitness": -0.1488664150238037,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 7,
+          "fitness": -0.2920519709587097,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 8,
+          "fitness": -0.08082997798919678,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 9,
+          "fitness": -0.1873418688774109,
+          "best": 0.01579335331916809
+        },
+        {
+          "evaluation": 10,
+          "fitness": -0.21386146545410156,
+          "best": 0.01579335331916809
+        }
+      ],
+      "fit_width": 6
+    },
+    {
+      "task": "regression",
+      "method": "tune",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.0666802083838898,
+      "train_seconds": 0.08338795800045773,
+      "optimization_seconds": 0.07858549999946263,
+      "latency_seconds": 0.00010404200111224782,
+      "parameters": 205,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 481001472,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.2546629905700684,
+          "learning_rate": 0.001,
+          "duration": 0.0018712500004767207,
+          "elapsed": 0.002282999999806634
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.2451999187469482,
+          "learning_rate": 0.001,
+          "duration": 0.0017973750000237487,
+          "elapsed": 0.004081167000549613
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 0.1873418688774109,
+          "best": 0.1873418688774109,
+          "elapsed": 0.008153583999956027,
+          "run": 0
+        },
+        {
+          "evaluation": 2,
+          "fitness": 0.308988094329834,
+          "best": 0.1873418688774109,
+          "elapsed": 0.015513458998611895,
+          "run": 0
+        },
+        {
+          "evaluation": 3,
+          "fitness": 0.1488664150238037,
+          "best": 0.1488664150238037,
+          "elapsed": 0.023287333999178372,
+          "run": 0
+        },
+        {
+          "evaluation": 4,
+          "fitness": 0.31459397077560425,
+          "best": 0.1488664150238037,
+          "elapsed": 0.03075774999888381,
+          "run": 0
+        },
+        {
+          "evaluation": 5,
+          "fitness": 0.019418418407440186,
+          "best": 0.019418418407440186,
+          "elapsed": 0.037967499998558196,
+          "run": 0
+        },
+        {
+          "evaluation": 6,
+          "fitness": 0.1873418688774109,
+          "best": 0.019418418407440186,
+          "elapsed": 0.04712779199871875,
+          "run": 0
+        },
+        {
+          "evaluation": 7,
+          "fitness": 0.308988094329834,
+          "best": 0.019418418407440186,
+          "elapsed": 0.054855374999533524,
+          "run": 0
+        },
+        {
+          "evaluation": 8,
+          "fitness": 0.31459397077560425,
+          "best": 0.019418418407440186,
+          "elapsed": 0.06233491700004379,
+          "run": 0
+        },
+        {
+          "evaluation": 9,
+          "fitness": -0.01579335331916809,
+          "best": -0.01579335331916809,
+          "elapsed": 0.06980791699970723,
+          "run": 0
+        },
+        {
+          "evaluation": 10,
+          "fitness": 0.31459397077560425,
+          "best": -0.01579335331916809,
+          "elapsed": 0.07755516699944565,
+          "generation": 1,
+          "population_mean": 0.12976428866386414,
+          "run": 0
+        }
+      ],
+      "fit_width": 6
+    },
+    {
+      "task": "classification",
+      "method": "gru/Adam",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "accuracy",
+      "value": 0.75,
+      "train_seconds": 0.003990707999037113,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00015483300012419932,
+      "parameters": 113,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481001472,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.6840128302574158,
+          "learning_rate": 0.001,
+          "duration": 0.0017359170014970005,
+          "elapsed": 0.0023006660012470093
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.6816627979278564,
+          "learning_rate": 0.001,
+          "duration": 0.0015666250001231674,
+          "elapsed": 0.003868290999889723
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "univariate",
+      "method": "gru/Adam",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9055659327430767,
+      "train_seconds": 0.0036322079995443346,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 9.766699986357708e-05,
+      "parameters": 89,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481001472,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.805112361907959,
+          "learning_rate": 0.001,
+          "duration": 0.0015990829997463152,
+          "elapsed": 0.0019766250006796326
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.7920435667037964,
+          "learning_rate": 0.001,
+          "duration": 0.0015326250013458775,
+          "elapsed": 0.0035099579999950947
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "univariate",
+      "method": "naive",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.3743840910930756,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 4.516671954964598e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "univariate",
+      "method": "seasonal",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.06990816161943089,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 2.604171337831455e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "multivariate",
+      "method": "gru/Adam",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.7951351229643673,
+      "train_seconds": 0.003651375000117696,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 9.825000051932875e-05,
+      "parameters": 106,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481001472,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.6694324016571045,
+          "learning_rate": 0.001,
+          "duration": 0.0015646659994672518,
+          "elapsed": 0.00192349999997532
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.6596931219100952,
+          "learning_rate": 0.001,
+          "duration": 0.0016092500009108335,
+          "elapsed": 0.003533499999321066
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "multivariate",
+      "method": "naive",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.3676737162871905,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 3.300002996790378e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "multivariate",
+      "method": "seasonal",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.07572006210414757,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 2.258335977482299e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "spatial",
+      "method": "convlstm/Adam",
+      "seed": 17,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.22241590130535033,
+      "train_seconds": 0.023547291000795667,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0002823750000970904,
+      "parameters": 753,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481001472,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.052708711475133896,
+          "learning_rate": 0.001,
+          "duration": 0.011402750000343076,
+          "elapsed": 0.011784958998759976
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.050804466009140015,
+          "learning_rate": 0.001,
+          "duration": 0.01163300000007439,
+          "elapsed": 0.023418875000061234
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "rnn/SGD",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.1134970219497284,
+      "train_seconds": 0.002058457999737584,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 7.095799992384855e-05,
+      "parameters": 41,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 480968704,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.6761330366134644,
+          "learning_rate": 0.001,
+          "duration": 0.0008398749996558763,
+          "elapsed": 0.0012411660009092884
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.6697442531585693,
+          "learning_rate": 0.001,
+          "duration": 0.0007031250006548362,
+          "elapsed": 0.0019452080014161766
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "lstm/Adam",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9810945088610442,
+      "train_seconds": 0.0022924580007384066,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00012495899864006788,
+      "parameters": 149,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 480985088,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.4034723043441772,
+          "learning_rate": 0.001,
+          "duration": 0.0009927920000336599,
+          "elapsed": 0.001357208000626997
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.394704818725586,
+          "learning_rate": 0.001,
+          "duration": 0.000825166000140598,
+          "elapsed": 0.0021831670001120074
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "gru/AdamW",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 1.196720204276772,
+      "train_seconds": 0.0039552079997520195,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00014029199883225374,
+      "parameters": 113,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481017856,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.7705292701721191,
+          "learning_rate": 0.001,
+          "duration": 0.0016457919991808012,
+          "elapsed": 0.0020847920004598564
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.7507848739624023,
+          "learning_rate": 0.001,
+          "duration": 0.0017330409991700435,
+          "elapsed": 0.0038186250003491296
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "PSO",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9512590375963109,
+      "train_seconds": 0.010177374999329913,
+      "optimization_seconds": 0.00864562499918975,
+      "latency_seconds": 9.76250012172386e-05,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 0,
+      "samples": 1296,
+      "peak_rss": 481034240,
+      "history": [
+        {
+          "stage": "full_weights",
+          "best_fitness": 1.1936835050582886,
+          "evaluations": 18,
+          "duration": 0.00864562499918975,
+          "stopped": null
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 2.249446153640747,
+          "best": 2.249446153640747,
+          "elapsed": 0.0007165409988374449,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 1.8058702945709229,
+          "best": 1.8058702945709229,
+          "elapsed": 0.0012707080004474847,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 1.4223076105117798,
+          "best": 1.4223076105117798,
+          "elapsed": 0.001705415999822435,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 2.3165407180786133,
+          "best": 1.4223076105117798,
+          "elapsed": 0.002134207999915816,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 1.9639214277267456,
+          "best": 1.4223076105117798,
+          "elapsed": 0.002569291000327212,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 1.4597190618515015,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0030014160001883283,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 3.2403247356414795,
+          "best": 1.4223076105117798,
+          "elapsed": 0.003530333000526298,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 2.289497137069702,
+          "best": 1.4223076105117798,
+          "elapsed": 0.003959083000154351,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 1.3603761196136475,
+          "best": 1.3603761196136475,
+          "elapsed": 0.004407165999509743,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 1.1936835050582886,
+          "best": 1.1936835050582886,
+          "elapsed": 0.004844916000365629,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 1.6637990474700928,
+          "best": 1.1936835050582886,
+          "elapsed": 0.0052911250004399335,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 3.121276617050171,
+          "best": 1.1936835050582886,
+          "elapsed": 0.005735208000260172,
+          "generation": 1,
+          "population_mean": 1.6221490303675334,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 1.9565950632095337,
+          "best": 1.1936835050582886,
+          "elapsed": 0.006348416000037105,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 1.5916132926940918,
+          "best": 1.1936835050582886,
+          "elapsed": 0.006811749999542371,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 1.7846202850341797,
+          "best": 1.1936835050582886,
+          "elapsed": 0.007272540999110788,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 2.1717560291290283,
+          "best": 1.1936835050582886,
+          "elapsed": 0.007698999999774969,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.4345393180847168,
+          "best": 1.1936835050582886,
+          "elapsed": 0.008115124999676482,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.9222551584243774,
+          "best": 1.1936835050582886,
+          "elapsed": 0.00855674999911571,
+          "generation": 2,
+          "population_mean": 1.4994210600852966,
+          "stage": "full_weights"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "DE",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9775455197986821,
+      "train_seconds": 0.01003879100062477,
+      "optimization_seconds": 0.00885970899980748,
+      "latency_seconds": 0.00010850000035134144,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 0,
+      "samples": 1296,
+      "peak_rss": 481034240,
+      "history": [
+        {
+          "stage": "full_weights",
+          "best_fitness": 1.199832797050476,
+          "evaluations": 18,
+          "duration": 0.00885970899980748,
+          "stopped": null
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 2.249446153640747,
+          "best": 2.249446153640747,
+          "elapsed": 0.0005708339995180722,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 1.8058702945709229,
+          "best": 1.8058702945709229,
+          "elapsed": 0.0009884169994620606,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 1.4223076105117798,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0014076669995120028,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 2.3165407180786133,
+          "best": 1.4223076105117798,
+          "elapsed": 0.00190933399971982,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 1.9639214277267456,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0023468340004910715,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 1.4597190618515015,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0027679169998009456,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 1.4815082550048828,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0033483339993836125,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 2.243224620819092,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0038502919996972196,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 2.0412051677703857,
+          "best": 1.4223076105117798,
+          "elapsed": 0.00435658400056127,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 2.9495134353637695,
+          "best": 1.4223076105117798,
+          "elapsed": 0.004842209000344155,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 2.589571237564087,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0053248749991325894,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 2.5216894149780273,
+          "best": 1.4223076105117798,
+          "elapsed": 0.005803500000183703,
+          "generation": 1,
+          "population_mean": 1.741644561290741,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 2.301555871963501,
+          "best": 1.4223076105117798,
+          "elapsed": 0.006378874999427353,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 2.323824644088745,
+          "best": 1.4223076105117798,
+          "elapsed": 0.006861874999231077,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 2.2061767578125,
+          "best": 1.4223076105117798,
+          "elapsed": 0.007338208999499329,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 1.199832797050476,
+          "best": 1.199832797050476,
+          "elapsed": 0.007818042000508285,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.2384272813796997,
+          "best": 1.199832797050476,
+          "elapsed": 0.008306916999572422,
+          "stage": "full_weights"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.4329026937484741,
+          "best": 1.199832797050476,
+          "elapsed": 0.008789584000624018,
+          "generation": 2,
+          "population_mean": 1.4301414887110393,
+          "stage": "full_weights"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "Hybrid",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9391767816973703,
+      "train_seconds": 0.01329795799938438,
+      "optimization_seconds": 0.008590457999162027,
+      "latency_seconds": 0.00010520899922994431,
+      "parameters": 113,
+      "evaluations": 18,
+      "updates": 6,
+      "samples": 1440,
+      "peak_rss": 481099776,
+      "history": [
+        {
+          "stage": "initialization",
+          "best_fitness": 1.1936835050582886,
+          "evaluations": 18,
+          "duration": 0.008590457999162027,
+          "stopped": null
+        },
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.1916004419326782,
+          "learning_rate": 0.001,
+          "duration": 0.001708374998997897,
+          "elapsed": 0.011620332999882521
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.1801987886428833,
+          "learning_rate": 0.001,
+          "duration": 0.0015574579992971849,
+          "elapsed": 0.013178875000448897
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 2.249446153640747,
+          "best": 2.249446153640747,
+          "elapsed": 0.0006730409986630548,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 2,
+          "fitness": 1.8058702945709229,
+          "best": 1.8058702945709229,
+          "elapsed": 0.0011543330001586583,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 3,
+          "fitness": 1.4223076105117798,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0016352909988199826,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 4,
+          "fitness": 2.3165407180786133,
+          "best": 1.4223076105117798,
+          "elapsed": 0.002106415999151068,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 5,
+          "fitness": 1.9639214277267456,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0025792910000745906,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 6,
+          "fitness": 1.4597190618515015,
+          "best": 1.4223076105117798,
+          "elapsed": 0.003042000000277767,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 7,
+          "fitness": 3.2403247356414795,
+          "best": 1.4223076105117798,
+          "elapsed": 0.0035638749995996477,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 8,
+          "fitness": 2.289497137069702,
+          "best": 1.4223076105117798,
+          "elapsed": 0.004036082998936763,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 9,
+          "fitness": 1.3603761196136475,
+          "best": 1.3603761196136475,
+          "elapsed": 0.004457916000319528,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 10,
+          "fitness": 1.1936835050582886,
+          "best": 1.1936835050582886,
+          "elapsed": 0.004906000000119093,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 11,
+          "fitness": 1.6637990474700928,
+          "best": 1.1936835050582886,
+          "elapsed": 0.005340665999028715,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 12,
+          "fitness": 3.121276617050171,
+          "best": 1.1936835050582886,
+          "elapsed": 0.0057749579991650535,
+          "generation": 1,
+          "population_mean": 1.6221490303675334,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 13,
+          "fitness": 1.9565950632095337,
+          "best": 1.1936835050582886,
+          "elapsed": 0.006289666000157013,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 14,
+          "fitness": 1.5916132926940918,
+          "best": 1.1936835050582886,
+          "elapsed": 0.0067604999985633185,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 15,
+          "fitness": 1.7846202850341797,
+          "best": 1.1936835050582886,
+          "elapsed": 0.007200415999250254,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 16,
+          "fitness": 2.1717560291290283,
+          "best": 1.1936835050582886,
+          "elapsed": 0.007659749999220367,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 17,
+          "fitness": 1.4345393180847168,
+          "best": 1.1936835050582886,
+          "elapsed": 0.00810112499857496,
+          "stage": "initialization"
+        },
+        {
+          "evaluation": 18,
+          "fitness": 1.9222551584243774,
+          "best": 1.1936835050582886,
+          "elapsed": 0.008527165999112185,
+          "generation": 2,
+          "population_mean": 1.4994210600852966,
+          "stage": "initialization"
+        }
+      ],
+      "fit_width": 4
+    },
+    {
+      "task": "regression",
+      "method": "grid",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9437516393722524,
+      "train_seconds": 0.07927945899973565,
+      "optimization_seconds": 0.0752275352479046,
+      "latency_seconds": 0.00012387499918986578,
+      "parameters": 205,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 481116160,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.2467938661575317,
+          "learning_rate": 0.001,
+          "duration": 0.0017819170006987406,
+          "elapsed": 0.0021964170009596273
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.2372987270355225,
+          "learning_rate": 0.001,
+          "duration": 0.0017564999998285202,
+          "elapsed": 0.0039536250005767215
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": -0.2766640782356262,
+          "best": -0.2766640782356262
+        },
+        {
+          "evaluation": 2,
+          "fitness": 0.04402679204940796,
+          "best": 0.04402679204940796
+        },
+        {
+          "evaluation": 3,
+          "fitness": -0.33709126710891724,
+          "best": 0.04402679204940796
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.24258148670196533,
+          "best": 0.04402679204940796
+        },
+        {
+          "evaluation": 5,
+          "fitness": 0.061212390661239624,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 6,
+          "fitness": -0.1294565200805664,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 7,
+          "fitness": -0.03671926259994507,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 8,
+          "fitness": -0.14407336711883545,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 9,
+          "fitness": 0.02700066566467285,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 10,
+          "fitness": -0.09997326135635376,
+          "best": 0.061212390661239624
+        }
+      ],
+      "fit_width": 6
+    },
+    {
+      "task": "regression",
+      "method": "random",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9437516393722524,
+      "train_seconds": 0.08007412500046485,
+      "optimization_seconds": 0.07594209260605567,
+      "latency_seconds": 0.00011395799992897082,
+      "parameters": 205,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 481116160,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.2467938661575317,
+          "learning_rate": 0.001,
+          "duration": 0.0018142919998354046,
+          "elapsed": 0.0022112080005172174
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.2372987270355225,
+          "learning_rate": 0.001,
+          "duration": 0.0018162910000683041,
+          "elapsed": 0.00402833299995109
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": -0.2766640782356262,
+          "best": -0.2766640782356262
+        },
+        {
+          "evaluation": 2,
+          "fitness": 0.04402679204940796,
+          "best": 0.04402679204940796
+        },
+        {
+          "evaluation": 3,
+          "fitness": -0.33709126710891724,
+          "best": 0.04402679204940796
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.24258148670196533,
+          "best": 0.04402679204940796
+        },
+        {
+          "evaluation": 5,
+          "fitness": 0.061212390661239624,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 6,
+          "fitness": -0.1294565200805664,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 7,
+          "fitness": -0.03671926259994507,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 8,
+          "fitness": -0.14407336711883545,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 9,
+          "fitness": 0.02700066566467285,
+          "best": 0.061212390661239624
+        },
+        {
+          "evaluation": 10,
+          "fitness": -0.09997326135635376,
+          "best": 0.061212390661239624
+        }
+      ],
+      "fit_width": 6
+    },
+    {
+      "task": "regression",
+      "method": "tune",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.9437516393722524,
+      "train_seconds": 0.08448508299989044,
+      "optimization_seconds": 0.07921729100053199,
+      "latency_seconds": 0.00011462499969638884,
+      "parameters": 205,
+      "evaluations": 10,
+      "updates": 86,
+      "samples": 1584,
+      "peak_rss": 481198080,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 1.2467938661575317,
+          "learning_rate": 0.001,
+          "duration": 0.0020252909998816904,
+          "elapsed": 0.0025424169998586876
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 1.2372987270355225,
+          "learning_rate": 0.001,
+          "duration": 0.001931333999891649,
+          "elapsed": 0.0044744999995600665
+        }
+      ],
+      "optimization_history": [
+        {
+          "evaluation": 1,
+          "fitness": 0.09997326135635376,
+          "best": 0.09997326135635376,
+          "elapsed": 0.008368291999431676,
+          "run": 0
+        },
+        {
+          "evaluation": 2,
+          "fitness": 0.14407336711883545,
+          "best": 0.09997326135635376,
+          "elapsed": 0.016749750000599306,
+          "run": 0
+        },
+        {
+          "evaluation": 3,
+          "fitness": -0.04402679204940796,
+          "best": -0.04402679204940796,
+          "elapsed": 0.024346624999452615,
+          "run": 0
+        },
+        {
+          "evaluation": 4,
+          "fitness": -0.02700066566467285,
+          "best": -0.04402679204940796,
+          "elapsed": 0.03224950000003446,
+          "run": 0
+        },
+        {
+          "evaluation": 5,
+          "fitness": -0.02700066566467285,
+          "best": -0.04402679204940796,
+          "elapsed": 0.04029037500004051,
+          "run": 0
+        },
+        {
+          "evaluation": 6,
+          "fitness": 0.14407336711883545,
+          "best": -0.04402679204940796,
+          "elapsed": 0.048240000000078,
+          "run": 0
+        },
+        {
+          "evaluation": 7,
+          "fitness": -0.061212390661239624,
+          "best": -0.061212390661239624,
+          "elapsed": 0.05583537500024249,
+          "run": 0
+        },
+        {
+          "evaluation": 8,
+          "fitness": 0.24258148670196533,
+          "best": -0.061212390661239624,
+          "elapsed": 0.0631672500003333,
+          "run": 0
+        },
+        {
+          "evaluation": 9,
+          "fitness": 0.03671926259994507,
+          "best": -0.061212390661239624,
+          "elapsed": 0.07050833299945225,
+          "run": 0
+        },
+        {
+          "evaluation": 10,
+          "fitness": 0.03671926259994507,
+          "best": -0.061212390661239624,
+          "elapsed": 0.07814033300019219,
+          "generation": 1,
+          "population_mean": -0.011853450536727905,
+          "run": 0
+        }
+      ],
+      "fit_width": 6
+    },
+    {
+      "task": "classification",
+      "method": "gru/Adam",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "accuracy",
+      "value": 0.375,
+      "train_seconds": 0.004626292000466492,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.00016533300004084595,
+      "parameters": 113,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481198080,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.7387878894805908,
+          "learning_rate": 0.001,
+          "duration": 0.00198462499974994,
+          "elapsed": 0.0027184169994143303
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.7367432117462158,
+          "learning_rate": 0.001,
+          "duration": 0.0017552499994053505,
+          "elapsed": 0.004475124998862157
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "univariate",
+      "method": "gru/Adam",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.7294446472543655,
+      "train_seconds": 0.004782917001648457,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 9.795799996936694e-05,
+      "parameters": 89,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481198080,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.5516306161880493,
+          "learning_rate": 0.001,
+          "duration": 0.00199662500017439,
+          "elapsed": 0.002943542000139132
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.5449901223182678,
+          "learning_rate": 0.001,
+          "duration": 0.0015313750009227078,
+          "elapsed": 0.004476250000152504
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "univariate",
+      "method": "naive",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.3683442848792727,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 4.3375014987153314e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "univariate",
+      "method": "seasonal",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.0702824168732793,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 2.604171337831455e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "multivariate",
+      "method": "gru/Adam",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.7155226070387637,
+      "train_seconds": 0.00425491699934355,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0001000419997581048,
+      "parameters": 106,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481198080,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.5072785019874573,
+          "learning_rate": 0.001,
+          "duration": 0.001895791001516045,
+          "elapsed": 0.0024507500002073357
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.4993220865726471,
+          "learning_rate": 0.001,
+          "duration": 0.0016428330000053393,
+          "elapsed": 0.004094709000128205
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    },
+    {
+      "task": "multivariate",
+      "method": "naive",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.37732971597824555,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 4.6874977973250985e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "multivariate",
+      "method": "seasonal",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.06313800812117284,
+      "train_seconds": 0.0,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 3.6458307780170195e-08,
+      "parameters": 0,
+      "evaluations": 0,
+      "updates": 0,
+      "samples": 0,
+      "peak_rss": null,
+      "history": [],
+      "optimization_history": [],
+      "fit_width": null
+    },
+    {
+      "task": "spatial",
+      "method": "convlstm/Adam",
+      "seed": 41,
+      "length": 12,
+      "width": 4,
+      "metric": "RMSE",
+      "value": 0.538483855483025,
+      "train_seconds": 0.023551374999442487,
+      "optimization_seconds": 0.0,
+      "latency_seconds": 0.0002863339996110881,
+      "parameters": 753,
+      "evaluations": 0,
+      "updates": 6,
+      "samples": 144,
+      "peak_rss": 481198080,
+      "history": [
+        {
+          "stage": "gradient",
+          "epoch": 1,
+          "loss": 0.3019509017467499,
+          "learning_rate": 0.001,
+          "duration": 0.01158995799960394,
+          "elapsed": 0.012041833000694169
+        },
+        {
+          "stage": "gradient",
+          "epoch": 2,
+          "loss": 0.2950393557548523,
+          "learning_rate": 0.001,
+          "duration": 0.011364916999809793,
+          "elapsed": 0.023407915999996476
+        }
+      ],
+      "optimization_history": [],
+      "fit_width": 4
+    }
+  ],
+  "summary": {
+    "regression/rnn/SGD/T12/H4": {
+      "n": 3,
+      "mean": 1.2445788758435528,
+      "sd": 0.1954371771227309,
+      "median": 1.1510322454941122,
+      "iqr": 0.17785516906854437,
+      "mean_ci": [
+        0.759086013874948,
+        1.7300717378121575
+      ]
+    },
+    "regression/lstm/Adam/T12/H4": {
+      "n": 3,
+      "mean": 1.1519839817331625,
+      "sd": 0.2077389317895354,
+      "median": 1.0916444432038666,
+      "iqr": 0.20105924213676651,
+      "mean_ci": [
+        0.6359318670760482,
+        1.668036096390277
+      ]
+    },
+    "regression/gru/AdamW/T12/H4": {
+      "n": 3,
+      "mean": 1.2832552347661126,
+      "sd": 0.3633593061130778,
+      "median": 1.196720204276772,
+      "iqr": 0.3555471160235082,
+      "mean_ci": [
+        0.38062067953518375,
+        2.1858897899970415
+      ]
+    },
+    "regression/PSO/T12/H4": {
+      "n": 3,
+      "mean": 1.141252496970391,
+      "sd": 0.32102279337370637,
+      "median": 0.9605999968167515,
+      "iqr": 0.2803197094508998,
+      "mean_ci": [
+        0.34378766961933305,
+        1.9387173243214488
+      ]
+    },
+    "regression/DE/T12/H4": {
+      "n": 3,
+      "mean": 1.153872124239125,
+      "sd": 0.2574605353942677,
+      "median": 1.0347490937927168,
+      "iqr": 0.2358881196636471,
+      "mean_ci": [
+        0.5143046989787939,
+        1.793439549499456
+      ]
+    },
+    "regression/Hybrid/T12/H4": {
+      "n": 3,
+      "mean": 1.1299929717756256,
+      "sd": 0.3223928711302808,
+      "median": 0.9485815415665512,
+      "iqr": 0.28152190518279274,
+      "mean_ci": [
+        0.3291246826014308,
+        1.9308612609498206
+      ]
+    },
+    "regression/grid/T12/H4": {
+      "n": 3,
+      "mean": 1.0955142448166308,
+      "sd": 0.1680452872376423,
+      "median": 1.0666802083838898,
+      "iqr": 0.16617962366074912,
+      "mean_ci": [
+        0.678066609507687,
+        1.5129618801255746
+      ]
+    },
+    "regression/random/T12/H4": {
+      "n": 3,
+      "mean": 1.0955142448166308,
+      "sd": 0.1680452872376423,
+      "median": 1.0666802083838898,
+      "iqr": 0.16617962366074912,
+      "mean_ci": [
+        0.678066609507687,
+        1.5129618801255746
+      ]
+    },
+    "regression/tune/T12/H4": {
+      "n": 3,
+      "mean": 1.0955142448166308,
+      "sd": 0.1680452872376423,
+      "median": 1.0666802083838898,
+      "iqr": 0.16617962366074912,
+      "mean_ci": [
+        0.678066609507687,
+        1.5129618801255746
+      ]
+    },
+    "classification/gru/Adam/T12/H4": {
+      "n": 3,
+      "mean": 0.5416666666666666,
+      "sd": 0.19094065395649332,
+      "median": 0.5,
+      "iqr": 0.1875,
+      "mean_ci": [
+        0.0673437874670717,
+        1.0159895458662616
+      ]
+    },
+    "univariate/gru/Adam/T12/H4": {
+      "n": 3,
+      "mean": 0.8455365906766205,
+      "sd": 0.10055813370202041,
+      "median": 0.9015991920324189,
+      "iqr": 0.08806064274435554,
+      "mean_ci": [
+        0.5957363385241997,
+        1.095336842829041
+      ]
+    },
+    "univariate/naive/T12/H4": {
+      "n": 3,
+      "mean": 0.371101349992032,
+      "sd": 0.0030540245920043,
+      "median": 0.3705756740037477,
+      "iqr": 0.0030199031069014226,
+      "mean_ci": [
+        0.3635147323304212,
+        0.37868796765364277
+      ]
+    },
+    "univariate/seasonal/T12/H4": {
+      "n": 3,
+      "mean": 0.06923507314362987,
+      "sd": 0.0015016430930556034,
+      "median": 0.06990816161943089,
+      "iqr": 0.0013838879675499433,
+      "mean_ci": [
+        0.06550478490658103,
+        0.0729653613806787
+      ]
+    },
+    "multivariate/gru/Adam/T12/H4": {
+      "n": 3,
+      "mean": 0.7354613697619157,
+      "sd": 0.05261834541577343,
+      "median": 0.7155226070387637,
+      "iqr": 0.049704371840875616,
+      "mean_ci": [
+        0.6047501535846878,
+        0.8661725859391436
+      ]
+    },
+    "multivariate/naive/T12/H4": {
+      "n": 3,
+      "mean": 0.372480725054639,
+      "sd": 0.004828136740450779,
+      "median": 0.37243874289848095,
+      "iqr": 0.004827999845527564,
+      "mean_ci": [
+        0.3604869685001979,
+        0.38447448160908004
+      ]
+    },
+    "multivariate/seasonal/T12/H4": {
+      "n": 3,
+      "mean": 0.06747538839498503,
+      "sd": 0.007143334452485869,
+      "median": 0.06356809495963466,
+      "iqr": 0.0062910269914873695,
+      "mean_ci": [
+        0.04973036189391948,
+        0.08522041489605058
+      ]
+    },
+    "spatial/convlstm/Adam/T12/H4": {
+      "n": 3,
+      "mean": 0.32709168432830593,
+      "sd": 0.1830738335656739,
+      "median": 0.22241590130535033,
+      "iqr": 0.15905427964324126,
+      "mean_ci": [
+        -0.12768892966688794,
+        0.7818722983234998
+      ]
+    }
+  }
+}
